@@ -1,0 +1,6 @@
+{
+  "include": ["./src", "./lib"],
+  "venvPath": "./venv",
+  "pythonVersion": "3.12.3",
+  "pythonPlatform": "Linux"
+}
